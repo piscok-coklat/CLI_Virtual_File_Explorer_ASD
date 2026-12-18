@@ -6,7 +6,7 @@
 
 ### Link sesi AI chat
 
-- zaidan: 
+- zaidan: https://claude.ai/share/9135d9f6-3a1a-4c60-b634-616771337b75
 - zul: 
 
 ### Log pemakaian AI:
