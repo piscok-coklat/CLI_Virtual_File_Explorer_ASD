@@ -39,6 +39,9 @@ class HashTable:
                 return v
         return None
 
+    def get(self, key):
+        return self.search(key)
+
     def delete(self, key):
         index = self.hash(key)
         bucket = self.buckets[index]
